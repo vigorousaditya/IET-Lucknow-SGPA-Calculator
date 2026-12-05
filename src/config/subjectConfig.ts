@@ -40,20 +40,8 @@ export const BRANCH_OPTIONS: BranchOption[] = [
    ========================================================================= */
 
 const COMMON_SEM_I_SUBJECTS: Subject[] = [
-  { id: 'eng_phy', name: 'Engineering Physics', fullName: 'Engineering Physics', code: 'KAS101T', credits: 4, category: 'theory' },
-  { id: 'eng_math1', name: 'Engineering Maths-I', fullName: 'Engineering Mathematics-I', code: 'KAS103T', credits: 4, category: 'theory' },
-  { id: 'basic_ee', name: 'Basic Electrical Engg', fullName: 'Basic Electrical Engineering', code: 'KEE101T', credits: 3, category: 'theory' },
-  { id: 'pps', name: 'Programming for PS', fullName: 'Programming for Problem Solving', code: 'KCS101T', credits: 3, category: 'theory' },
-  { id: 'env_eco', name: 'Environment & Ecology', fullName: 'Environment and Ecology', code: 'KAS105T', credits: 3, category: 'theory' },
-  { id: 'phy_lab', name: 'Engineering Physics Lab', fullName: 'Engineering Physics Lab', code: 'KAS151P', credits: 1, category: 'lab' },
-  { id: 'ee_lab', name: 'Basic Electrical Lab', fullName: 'Basic Electrical Engineering Lab', code: 'KEE151P', credits: 1, category: 'lab' },
-  { id: 'pps_lab', name: 'PPS Lab', fullName: 'Programming for Problem Solving Lab', code: 'KCS151P', credits: 1, category: 'lab' },
-  { id: 'egd_lab', name: 'Engg Graphics & Design', fullName: 'Engineering Graphics & Design Lab', code: 'KCE151P', credits: 2, category: 'lab' },
-];
-
-const COMMON_SEM_II_SUBJECTS: Subject[] = [
   { id: 'eng_chem', name: 'Engineering Chemistry', fullName: 'Engineering Chemistry', code: 'KAS202T', credits: 4, category: 'theory' },
-  { id: 'eng_math2', name: 'Engineering Maths-II', fullName: 'Engineering Mathematics-II', code: 'KAS203T', credits: 4, category: 'theory' },
+  { id: 'eng_math1', name: 'Engineering Maths-I', fullName: 'Engineering Mathematics-I', code: 'KAS103T', credits: 4, category: 'theory' },
   { id: 'fund_ec', name: 'Fundamental Electronics', fullName: 'Fundamentals of Electronics Engineering', code: 'KEC201T', credits: 3, category: 'theory' },
   { id: 'fund_me', name: 'Fundamental Mechanical', fullName: 'Fundamentals of Mechanical Engineering', code: 'KME201T', credits: 3, category: 'theory' },
   { id: 'soft_skills', name: 'Soft Skills', fullName: 'Soft Skills & Professional Communication', code: 'KAS204T', credits: 3, category: 'theory' },
@@ -61,6 +49,18 @@ const COMMON_SEM_II_SUBJECTS: Subject[] = [
   { id: 'ec_lab', name: 'Electronics Engg Lab', fullName: 'Electronics Engineering Lab', code: 'KEC251P', credits: 1, category: 'lab' },
   { id: 'eng_lab', name: 'English Language Lab', fullName: 'English Language Lab', code: 'KAS254P', credits: 1, category: 'lab' },
   { id: 'ws_lab', name: 'Workshop Practice Lab', fullName: 'Workshop Practice Lab', code: 'KWS251P', credits: 2, category: 'lab' },
+];
+
+const COMMON_SEM_II_SUBJECTS: Subject[] = [
+  { id: 'eng_phy', name: 'Engineering Physics', fullName: 'Engineering Physics', code: 'KAS101T', credits: 4, category: 'theory' },
+  { id: 'eng_math2', name: 'Engineering Maths-II', fullName: 'Engineering Mathematics-II', code: 'KAS203T', credits: 4, category: 'theory' },
+  { id: 'basic_ee', name: 'Basic Electrical Engg', fullName: 'Basic Electrical Engineering', code: 'KEE101T', credits: 3, category: 'theory' },
+  { id: 'pps', name: 'Programming for PS', fullName: 'Programming for Problem Solving', code: 'KCS101T', credits: 3, category: 'theory' },
+  { id: 'env_eco', name: 'Environment & Ecology', fullName: 'Environment and Ecology', code: 'KAS105T', credits: 3, category: 'theory' },
+  { id: 'phy_lab', name: 'Engineering Physics Lab', fullName: 'Engineering Physics Lab', code: 'KAS151P', credits: 1, category: 'lab' },
+  { id: 'ee_lab', name: 'Basic Electrical Lab', fullName: 'Basic Electrical Engineering Lab', code: 'KEE151P', credits: 1, category: 'lab' },
+  { id: 'pps_lab', name: 'PPS Lab', fullName: 'Programming for Problem Solving Lab', code: 'KCS151P', credits: 1, category: 'lab' },
+  { id: 'egd_lab', name: 'Engg Graphics & Design', fullName: 'Engineering Graphics & Design Lab', code: 'KCE151P', credits: 2, category: 'lab' },
   { id: 'yoga_audit', name: 'Sports and Yoga', fullName: 'Sports and Yoga / NSS (Audit Non-Credit)', code: 'KMC201', credits: 0, category: 'audit' },
 ];
 
