@@ -27,7 +27,7 @@ export const SEMESTER_OPTIONS: SemesterOption[] = [
 export const BRANCH_OPTIONS: BranchOption[] = [
   { value: 'CSE-R', label: 'CSE-R', fullName: 'Computer Science & Engineering (Regular)', isAvailable: true },
   { value: 'CSE-AI', label: 'CSE-AI', fullName: 'Computer Science & Engineering (Artificial Intelligence)', isAvailable: true },
-  { value: 'IT', label: 'IT', fullName: 'Information Technology', isAvailable: true },
+  { value: 'CSE-SF', label: 'CSE-SF', fullName: 'Computer Science & Engineering (Self Finance)', isAvailable: true },
   { value: 'ECE', label: 'ECE', fullName: 'Electronics & Communication Engineering', isAvailable: true },
   { value: 'EE', label: 'EE', fullName: 'Electrical Engineering', isAvailable: true },
   { value: 'ME', label: 'ME', fullName: 'Mechanical Engineering', isAvailable: true },
@@ -65,12 +65,12 @@ const COMMON_SEM_II_SUBJECTS: Subject[] = [
 ];
 
 /* =========================================================================
-   CSE REGULAR & IT & CSE-AI CURRICULUM
+   CSE REGULAR & CSE-SF & CSE-AI CURRICULUM
    ========================================================================= */
 
 export const SEMESTER_III_CSE_SUBJECTS: Subject[] = [
-  { id: 'maths', name: 'Maths', fullName: 'Mathematics III / Integral Transforms', code: 'KAS-302', credits: 4, category: 'theory' },
-  { id: 'uhv', name: 'UHV', fullName: 'Universal Human Values and Professional Ethics', code: 'KVE-301', credits: 3, category: 'theory' },
+  { id: 'maths', name: 'Maths IV / IDC', fullName: 'Mathematics IV/ IDC', code: 'KAS-302', credits: 4, category: 'theory' },
+  { id: 'uhv', name: 'UHV / Tech Comm', fullName: 'Universal Human Values/ Tech Comm', code: 'KVE-301', credits: 3, category: 'theory' },
   { id: 'dsa', name: 'DSA', fullName: 'Data Structures and Algorithms', code: 'KCS-301', credits: 4, category: 'theory' },
   { id: 'dlco', name: 'DLCO', fullName: 'Digital Logic and Computer Organization', code: 'KCS-302', credits: 4, category: 'theory' },
   { id: 'dstl', name: 'DSTL', fullName: 'Discrete Structures and Theory of Logic', code: 'KCS-303', credits: 4, category: 'theory' },
@@ -78,7 +78,7 @@ export const SEMESTER_III_CSE_SUBJECTS: Subject[] = [
   { id: 'dlco_lab', name: 'DLCO Lab', fullName: 'Digital Logic and Computer Organization Lab', code: 'KCS-352', credits: 1, category: 'lab' },
   { id: 'linux_lab', name: 'Linux Lab', fullName: 'Linux Administration / Tools Lab', code: 'KCS-353', credits: 1, category: 'lab' },
   { id: 'mini_proj', name: 'Mini Proj', fullName: 'Mini Project or Internship Assessment', code: 'KCS-354', credits: 1, category: 'project' },
-  { id: 'css', name: 'CSS', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
+  { id: 'css', name: 'CSS / Python', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
 ];
 
 const CSE_SEM_IV_SUBJECTS: Subject[] = [
@@ -91,7 +91,7 @@ const CSE_SEM_IV_SUBJECTS: Subject[] = [
   { id: 'java_lab', name: 'Java Lab', fullName: 'Java Programming Lab', code: 'KCS-452', credits: 1, category: 'lab' },
   { id: 'py_lab', name: 'Python Lab', fullName: 'Python Programming Lab', code: 'KCS-453', credits: 1, category: 'lab' },
   { id: 'web_proj', name: 'Web Tech Mini Proj', fullName: 'Web Technology Mini Project', code: 'KCS-454', credits: 1, category: 'project' },
-  { id: 'py_audit', name: 'Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'KNC-402', credits: 0, category: 'audit' },
+  { id: 'py_audit', name: 'CSS / Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'KNC-402', credits: 0, category: 'audit' },
 ];
 
 const CSE_SEM_V_SUBJECTS: Subject[] = [
@@ -147,7 +147,7 @@ const ECE_SEM_III_SUBJECTS: Subject[] = [
   { id: 'dld_lab', name: 'DLD Lab', fullName: 'Digital Logic Design Lab', code: 'IEC352', credits: 1, category: 'lab' },
   { id: 'cir_lab', name: 'Circuit Sim Lab', fullName: 'Circuit Simulation Lab', code: 'IEC353', credits: 1, category: 'lab' },
   { id: 'mini_ece3', name: 'Mini Project', fullName: 'Mini Project / Internship Assessment', code: 'IEC354', credits: 1, category: 'project' },
-  { id: 'css_ece3', name: 'CSS', fullName: 'Computer System Security (Audit Non-Credit)', code: 'INC301', credits: 0, category: 'audit' },
+  { id: 'css_ece3', name: 'CSS / Python', fullName: 'CSS / Python (Audit Non-Credit)', code: 'INC301', credits: 0, category: 'audit' },
 ];
 
 const ECE_SEM_IV_SUBJECTS: Subject[] = [
@@ -160,7 +160,7 @@ const ECE_SEM_IV_SUBJECTS: Subject[] = [
   { id: 'nas_lab', name: 'NAS Lab', fullName: 'Network Analysis and Synthesis Lab', code: 'IEC452', credits: 1, category: 'lab' },
   { id: 'ss_lab', name: 'Signal & Systems Lab', fullName: 'Signal and Systems Lab', code: 'IEC453', credits: 1, category: 'lab' },
   { id: 'sensor_lab', name: 'Sensor & Inst Lab', fullName: 'Sensor & Instrumentation Lab', code: 'IEC454', credits: 1, category: 'lab' },
-  { id: 'py_ece4', name: 'Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'INC402', credits: 0, category: 'audit' },
+  { id: 'py_ece4', name: 'CSS / Python', fullName: 'CSS / Python (Audit Non-Credit)', code: 'INC402', credits: 0, category: 'audit' },
 ];
 
 const ECE_SEM_V_SUBJECTS: Subject[] = [
@@ -216,7 +216,7 @@ const EE_SEM_III_SUBJECTS: Subject[] = [
   { id: 'emi_ee_lab', name: 'EMI Lab', fullName: 'Measurement & Instrumentation Lab', code: 'IEE352', credits: 1, category: 'lab' },
   { id: 'ws_ee_lab', name: 'Electrical Workshop', fullName: 'Electrical Workshop Practice Lab', code: 'IEE353', credits: 1, category: 'lab' },
   { id: 'mini_ee3', name: 'Mini Project', fullName: 'Mini Project / Internship Assessment', code: 'IEE354', credits: 1, category: 'project' },
-  { id: 'css_ee3', name: 'CSS', fullName: 'Computer System Security (Audit Non-Credit)', code: 'INC301', credits: 0, category: 'audit' },
+  { id: 'css_ee3', name: 'CSS / Python', fullName: 'CSS / Python (Audit Non-Credit)', code: 'INC301', credits: 0, category: 'audit' },
 ];
 
 const EE_SEM_IV_SUBJECTS: Subject[] = [
@@ -229,7 +229,7 @@ const EE_SEM_IV_SUBJECTS: Subject[] = [
   { id: 'mach1_ee_lab', name: 'Machines-I Lab', fullName: 'Electrical Machines I Lab', code: 'IEE452', credits: 1, category: 'lab' },
   { id: 'nas_ee_lab', name: 'Network Lab', fullName: 'Network Analysis and Synthesis Lab', code: 'IEE453', credits: 1, category: 'lab' },
   { id: 'mini_ee4', name: 'Mini Project-II', fullName: 'Mini Project-II / Simulation Lab', code: 'IEE454', credits: 1, category: 'project' },
-  { id: 'py_ee4', name: 'Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'INC402', credits: 0, category: 'audit' },
+  { id: 'py_ee4', name: 'CSS / Python', fullName: 'CSS / Python (Audit Non-Credit)', code: 'INC402', credits: 0, category: 'audit' },
 ];
 
 const EE_SEM_V_SUBJECTS: Subject[] = [
@@ -285,7 +285,7 @@ const ME_SEM_III_SUBJECTS: Subject[] = [
   { id: 'mat_me_lab', name: 'Material Testing Lab', fullName: 'Material Testing Lab', code: 'IME352', credits: 1, category: 'lab' },
   { id: 'draw_me_lab', name: 'Machine Drawing Lab', fullName: 'Machine Drawing Lab', code: 'IME353', credits: 1, category: 'lab' },
   { id: 'mini_me3', name: 'Mini Project', fullName: 'Mini Project / Internship Assessment', code: 'IME354', credits: 1, category: 'project' },
-  { id: 'css_me3', name: 'CSS', fullName: 'Computer System Security (Audit Non-Credit)', code: 'INC301', credits: 0, category: 'audit' },
+  { id: 'css', name: 'CSS / Python', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
 ];
 
 const ME_SEM_IV_SUBJECTS: Subject[] = [
@@ -298,7 +298,7 @@ const ME_SEM_IV_SUBJECTS: Subject[] = [
   { id: 'mfg_lab', name: 'Mfg Lab', fullName: 'Manufacturing Processes Lab', code: 'IME452', credits: 1, category: 'lab' },
   { id: 'camd_lab', name: 'CAMD Lab', fullName: 'Computer Aided Machine Drawing Lab', code: 'IME453', credits: 1, category: 'lab' },
   { id: 'metro_lab', name: 'Metrology / Mini Proj', fullName: 'Measurement & Metrology Lab / Mini Project', code: 'IME454', credits: 1, category: 'lab' },
-  { id: 'py_me4', name: 'Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'INC402', credits: 0, category: 'audit' },
+  { id: 'css', name: 'CSS / Python', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
 ];
 
 const ME_SEM_V_SUBJECTS: Subject[] = [
@@ -423,7 +423,7 @@ const CHE_SEM_III_SUBJECTS: Subject[] = [
   { id: 'hto_che_lab', name: 'Heat Transfer Lab', fullName: 'Heat Transfer Lab', code: 'KCH352', credits: 1, category: 'lab' },
   { id: 'soft_che_lab', name: 'Soft Computing Lab', fullName: 'Soft Computing Lab', code: 'KCH353', credits: 1, category: 'lab' },
   { id: 'mini_che3', name: 'Mini Project', fullName: 'Mini Project / Internship Assessment', code: 'KCH354', credits: 1, category: 'project' },
-  { id: 'css_che3', name: 'CSS', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC301', credits: 0, category: 'audit' },
+  { id: 'css', name: 'CSS / Python', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
 ];
 
 const CHE_SEM_IV_SUBJECTS: Subject[] = [
@@ -435,7 +435,7 @@ const CHE_SEM_IV_SUBJECTS: Subject[] = [
   { id: 'mo_che_lab', name: 'Mechanical Ops Lab', fullName: 'Mechanical Operations Lab', code: 'KCH451', credits: 1, category: 'lab' },
   { id: 'cre1_che_lab', name: 'CRE Lab', fullName: 'Chemical Reaction Engineering Lab', code: 'KCH452', credits: 1, category: 'lab' },
   { id: 'num_che_lab', name: 'Numerical Methods Lab', fullName: 'Numerical Methods Lab', code: 'KCH453', credits: 1, category: 'lab' },
-  { id: 'py_che4', name: 'Python Programming', fullName: 'Python Programming (Audit Non-Credit)', code: 'KNC402', credits: 0, category: 'audit' },
+  { id: 'css', name: 'CSS / Python', fullName: 'Computer System Security (Audit Non-Credit)', code: 'KNC-301', credits: 0, category: 'audit' },
 ];
 
 const CHE_SEM_V_SUBJECTS: Subject[] = [
