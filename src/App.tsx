@@ -9,6 +9,8 @@ import { GradeReferenceTable } from './components/GradeReferenceTable';
 import { FormulaSection } from './components/FormulaSection';
 import { MarksheetPrint } from './components/MarksheetPrint';
 import { Footer } from './components/Footer';
+import { InstallAppBanner } from './components/InstallAppBanner';
+import { usePWAInstall } from './hooks/usePWAInstall';
 import { getCurriculumSubjects, BRANCH_OPTIONS } from './config/subjectConfig';
 import { calculateSGPAResult, validateMarksInput, generatePresetsForSubjects } from './utils/calculator';
 import { CalculationResult } from './types/calculator';
@@ -27,6 +29,17 @@ export const App: React.FC = () => {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [generalError, setGeneralError] = useState<string | null>(null);
   const [result, setResult] = useState<CalculationResult | null>(null);
+
+  const {
+    isInstalled,
+    canNativeInstall,
+    isBannerDismissed,
+    showInstructions,
+    platform,
+    triggerInstall,
+    dismissBanner,
+    closeInstructions,
+  } = usePWAInstall();
 
   // Dynamically resolve subjects for selected branch and semester
   const subjects = useMemo(() => {
@@ -162,9 +175,24 @@ export const App: React.FC = () => {
 
       {/* Screen content */}
       <div id="app-screen-content" className="flex-1 no-print">
-        <Header />
+        <Header
+          showInstallButton={!isInstalled}
+          onInstallClick={triggerInstall}
+        />
 
         <main className="max-w-lg mx-auto px-4 py-6 space-y-4">
+          {/* PWA Install option on site open */}
+          <InstallAppBanner
+            isInstalled={isInstalled}
+            isDismissed={isBannerDismissed}
+            canNativeInstall={canNativeInstall}
+            showInstructions={showInstructions}
+            platform={platform}
+            onInstall={triggerInstall}
+            onDismiss={dismissBanner}
+            onCloseInstructions={closeInstructions}
+          />
+
           {/* Semester & Branch selectors */}
           <SemesterBranchSelector
             selectedSemester={selectedSemester}
