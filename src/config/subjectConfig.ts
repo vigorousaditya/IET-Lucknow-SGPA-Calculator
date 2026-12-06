@@ -346,11 +346,11 @@ const ME_SEM_VIII_SUBJECTS: Subject[] = [
 
 const CE_SEM_III_SUBJECTS: Subject[] = [
   { id: 'maths_ce3', name: 'Maths III', fullName: 'Mathematics III', code: 'IAS303', credits: 4, category: 'theory' },
-  { id: 'techcomm_ce', name: 'Tech Comm', fullName: 'Technical Communication', code: 'IAS301', credits: 3, category: 'theory' },
-  { id: 'mos_ce', name: 'Mechanics of Solids', fullName: 'Mechanics of Solids', code: 'ICE301', credits: 4, category: 'theory' },
+  { id: 'uhv_ce4', name: 'UHV', fullName: 'Universal Human Values', code: 'IVE401', credits: 3, category: 'theory' },
+  { id: 'mos_ce', name: 'Engineering Mechanics', fullName: 'Engineering Mechanics', code: 'ICE301', credits: 4, category: 'theory' },
   { id: 'fm_ce', name: 'Fluid Mechanics', fullName: 'Fluid Mechanics', code: 'ICE302', credits: 4, category: 'theory' },
   { id: 'survey_ce', name: 'Surveying & Geomatics', fullName: 'Surveying and Geomatics', code: 'ICE303', credits: 4, category: 'theory' },
-  { id: 'mos_ce_lab', name: 'MOS Lab', fullName: 'Mechanics of Solids Lab', code: 'ICE351', credits: 1, category: 'lab' },
+  { id: 'mos_ce_lab', name: 'BPD Lab', fullName: 'BPD Lab', code: 'ICE351', credits: 1, category: 'lab' },
   { id: 'fm_ce_lab', name: 'Fluid Mechanics Lab', fullName: 'Fluid Mechanics Lab', code: 'ICE352', credits: 1, category: 'lab' },
   { id: 'survey_ce_lab', name: 'Surveying Lab', fullName: 'Surveying and Geomatics Lab', code: 'ICE353', credits: 1, category: 'lab' },
   { id: 'mini_ce3', name: 'Mini Project', fullName: 'Mini Project / Internship Assessment', code: 'ICE354', credits: 1, category: 'project' },
@@ -358,8 +358,8 @@ const CE_SEM_III_SUBJECTS: Subject[] = [
 ];
 
 const CE_SEM_IV_SUBJECTS: Subject[] = [
-  { id: 'idc_ce4', name: 'IDC / Energy Science', fullName: 'Inter-Departmental Course / Energy Science', code: 'IOE042', credits: 4, category: 'theory' },
-  { id: 'uhv_ce4', name: 'UHV', fullName: 'Universal Human Values', code: 'IVE401', credits: 3, category: 'theory' },
+  { id: 'idc_ce4', name: 'IDC', fullName: 'Inter-Departmental Course', code: 'IOE042', credits: 4, category: 'theory' },
+  { id: 'techcomm_ce', name: 'Tech Comm', fullName: 'Technical Communication', code: 'IAS301', credits: 3, category: 'theory' },
   { id: 'sa_ce', name: 'Structural Analysis', fullName: 'Structural Analysis', code: 'ICE401', credits: 4, category: 'theory' },
   { id: 'bmc_ce', name: 'Building Materials', fullName: 'Building Materials & Construction', code: 'ICE402', credits: 4, category: 'theory' },
   { id: 'he_ce', name: 'Hydraulic Engg', fullName: 'Hydraulic Engineering', code: 'ICE403', credits: 4, category: 'theory' },
