@@ -2,19 +2,159 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>IET Lucknow SGPA Calculator — B.Tech All Branches &amp; Semesters</title>
+    <meta
+      name="title"
+      content="IET Lucknow SGPA Calculator — B.Tech All Branches & Semesters"
+    />
+    <meta
+      name="description"
+      content="Official IET Lucknow SGPA Calculator for all B.Tech branches (CSE, IT, ECE, EE, ME, CE, CHE) and Semesters I–VIII. Accurate AKTU credit-weighted SGPA, percentage, and printable marksheet."
+    />
+    <meta
+      name="keywords"
+      content="IET Lucknow SGPA Calculator, IET Lucknow CGPA Calculator, Institute of Engineering and Technology Lucknow SGPA, IET Lucknow grading system, IET Lucknow BTech marks to SGPA, AKTU IET Lucknow SGPA formula, IET Lucknow CSE Sem 3 SGPA, IET Lucknow marksheet generator"
+    />
+    <meta name="author" content="Aditya Chaudhary" />
+    <meta name="application-name" content="IET Lucknow SGPA Calculator" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="language" content="English" />
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="IET Lucknow SGPA Calculator" />
+    <meta
+      property="og:title"
+      content="IET Lucknow SGPA Calculator — B.Tech All Branches & Semesters"
+    />
+    <meta
+      property="og:description"
+      content="Calculate your IET Lucknow SGPA accurately across Semesters I–VIII for CSE-R, CSE-AI, IT, ECE, EE, ME, CE & CHE with credit weights, AKTU percentage, and printable provisional marksheet."
+    />
+    <meta property="og:image" content="/icon-512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="IET Lucknow SGPA Calculator App Icon" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="IET Lucknow SGPA Calculator — B.Tech All Branches & Semesters"
+    />
+    <meta
+      name="twitter:description"
+      content="Calculate your IET Lucknow SGPA accurately across Semesters I–VIII for all B.Tech branches with credit weights and printable marksheet."
+    />
+    <meta name="twitter:image" content="/icon-512.png" />
+    <meta name="twitter:image:alt" content="IET Lucknow SGPA Calculator App Icon" />
+
+    <!-- PWA & Icons -->
     <link rel="icon" type="image/png" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#171717" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="IET SGPA" />
-    <title>SGPA Calculator — IET Lucknow</title>
-    <meta name="description" content="Accurate SGPA Calculator for IET Lucknow (Institute of Engineering and Technology, Lucknow) across all B.Tech branches and semesters with exact grading system and formula." />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) for Search Rich Results -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "IET Lucknow SGPA Calculator",
+            "alternateName": [
+              "SGPA Calculator IET Lucknow",
+              "IET Lucknow CGPA & SGPA Calculator",
+              "Institute of Engineering and Technology Lucknow SGPA Calculator"
+            ],
+            "description": "Free client-side SGPA calculator for Institute of Engineering and Technology (IET), Lucknow covering all B.Tech branches (CSE-R, CSE-AI, IT, ECE, EE, ME, CE, CHE) and Semesters I to VIII with official CBCS credit weights and printable provisional marksheet.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "en-IN",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            },
+            "audience": {
+              "@type": "EducationalAudience",
+              "educationalRole": "student"
+            },
+            "about": {
+              "@type": "CollegeOrUniversity",
+              "name": "Institute of Engineering and Technology, Lucknow",
+              "alternateName": "IET Lucknow",
+              "sameAs": "https://www.ietlucknow.ac.in/"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Aditya Chaudhary",
+              "url": "https://github.com/vigorousaditya"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How is SGPA calculated at IET Lucknow?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "SGPA at IET Lucknow is calculated using the credit-weighted formula: SGPA = Sum of (Subject Credits × Grade Point) divided by Total Registered Credits for that semester."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the official grading system for IET Lucknow B.Tech?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "IET Lucknow follows an 8-tier grading scale: 90–100 is A+ (10 GP), 80–89 is A (9 GP), 70–79 is B+ (8 GP), 60–69 is B (7 GP), 50–59 is C (6 GP), 45–49 is D (5 GP), 40–44 is E (4 GP), and 0–39 is F (0 GP)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do 0-credit audit courses affect IET Lucknow SGPA?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Non-credit audit courses such as CSS, Python Programming, Constitution of India, and Essence of Indian Traditional Knowledge carry 0 credits and do not contribute to the SGPA numerator or denominator."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I convert IET Lucknow SGPA to percentage?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Under AKTU / IET Lucknow ordinances, equivalent percentage is calculated as (SGPA - 0.75) × 10."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Early PWA install prompt capture -->
     <script>
       window.__deferredInstallPrompt = null;
       window.addEventListener('beforeinstallprompt', function (e) {
@@ -26,6 +166,19 @@
   </head>
   <body class="bg-neutral-50 text-neutral-900 antialiased selection:bg-neutral-900 selection:text-white">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:640px;margin:2rem auto;padding:1rem;font-family:sans-serif;line-height:1.6;">
+        <h1>IET Lucknow SGPA Calculator</h1>
+        <p>
+          Calculate your Semester Grade Point Average (SGPA) for Institute of Engineering and Technology (IET), Lucknow
+          across all B.Tech semesters (I to VIII) and branches (CSE-R, CSE-AI, IT, ECE, EE, ME, CE, and CHE).
+        </p>
+        <h2>Official IET Lucknow Grading System</h2>
+        <p>A+ (90–100): 10 | A (80–89): 9 | B+ (70–79): 8 | B (60–69): 7 | C (50–59): 6 | D (45–49): 5 | E (40–44): 4 | F (0–39): 0</p>
+        <h2>SGPA Formula</h2>
+        <p>SGPA = Σ (Credits × Grade Point) / Total Registered Credits. Please enable JavaScript to use the interactive calculator.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -193,6 +193,7 @@ export const SubjectRow: React.FC<SubjectRowProps> = ({
       <div className="relative flex items-center flex-shrink-0">
         <input
           id={`input-${subject.id}`}
+          aria-label={`${subject.fullName} marks out of 100`}
           type="text"
           inputMode="numeric"
           pattern="[0-9]*"

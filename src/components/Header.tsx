@@ -32,7 +32,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900">
-          SGPA Calculator
+          <span className="sr-only">IET Lucknow </span>SGPA Calculator
         </h1>
         <p className="text-xs text-neutral-500 mt-1 max-w-sm mx-auto">
           Official B.Tech curriculum schemes, credit weighting, and provisional marksheet generator

@@ -260,7 +260,10 @@ export const App: React.FC = () => {
           )}
 
           {/* Subject list card */}
-          <div className="bg-white rounded-xl border border-neutral-200 overflow-hidden shadow-sm">
+          <section
+            aria-label="Course Marks Entry"
+            className="bg-white rounded-xl border border-neutral-200 overflow-hidden shadow-sm"
+          >
             {/* Card header */}
             <div className="px-4 py-2.5 bg-neutral-50 border-b border-neutral-200 flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -296,7 +299,7 @@ export const App: React.FC = () => {
                 );
               })}
             </div>
-          </div>
+          </section>
 
           {/* Calculate & Reset buttons with Dynamic presets */}
           <QuickActions
