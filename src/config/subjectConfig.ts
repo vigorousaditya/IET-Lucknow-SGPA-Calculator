@@ -36,32 +36,59 @@ export const BRANCH_OPTIONS: BranchOption[] = [
 ];
 
 /* =========================================================================
-   COMMON FIRST YEAR CURRICULUM (Sem I & Sem II)
+   FIRST YEAR CURRICULUM (Sem I & Sem II — Physics & Chemistry Cycles)
    ========================================================================= */
 
-const COMMON_SEM_I_SUBJECTS: Subject[] = [
-  { id: 'eng_chem', name: 'Engineering Chemistry', fullName: 'Engineering Chemistry', code: 'KAS202T', credits: 4, category: 'theory' },
-  { id: 'eng_math1', name: 'Engineering Maths-I', fullName: 'Engineering Mathematics-I', code: 'KAS103T', credits: 4, category: 'theory' },
-  { id: 'fund_ec', name: 'Fundamental Electronics', fullName: 'Fundamentals of Electronics Engineering', code: 'KEC201T', credits: 3, category: 'theory' },
-  { id: 'fund_me', name: 'Fundamental Mechanical', fullName: 'Fundamentals of Mechanical Engineering', code: 'KME201T', credits: 3, category: 'theory' },
-  { id: 'soft_skills', name: 'Soft Skills', fullName: 'Soft Skills & Professional Communication', code: 'KAS204T', credits: 3, category: 'theory' },
-  { id: 'chem_lab', name: 'Engg Chemistry Lab', fullName: 'Engineering Chemistry Lab', code: 'KAS252P', credits: 1, category: 'lab' },
-  { id: 'ec_lab', name: 'Electronics Engg Lab', fullName: 'Electronics Engineering Lab', code: 'KEC251P', credits: 1, category: 'lab' },
-  { id: 'eng_lab', name: 'English Language Lab', fullName: 'English Language Lab', code: 'KAS254P', credits: 1, category: 'lab' },
-  { id: 'ws_lab', name: 'Workshop Practice Lab', fullName: 'Workshop Practice Lab', code: 'KWS251P', credits: 2, category: 'lab' },
+const CHEM_CYCLE_SEM_I: Subject[] = [
+  { id: 'maths1', name: 'Maths', fullName: 'Engineering Mathematics-I', code: 'IAS103', credits: 4, category: 'theory' },
+  { id: 'chem', name: 'Chemistry', fullName: 'Engineering Chemistry', code: 'IAS102', credits: 4, category: 'theory' },
+  { id: 'ece', name: 'ECE', fullName: 'Fundamentals of Electronics Engineering', code: 'IEC101', credits: 3, category: 'theory' },
+  { id: 'mech', name: 'Mechanical', fullName: 'Fundamentals of Mechanical Engineering', code: 'IME101', credits: 3, category: 'theory' },
+  { id: 'soft_skills', name: 'Soft Skills', fullName: 'Soft Skills & Professional Communication', code: 'IAS105', credits: 2, category: 'theory' },
+  { id: 'ai', name: 'AI', fullName: 'Artificial Intelligence', code: 'ICS102', credits: 2, category: 'theory' },
+  { id: 'chem_lab', name: 'Chem Lab', fullName: 'Engineering Chemistry Lab', code: 'IAS152', credits: 1, category: 'lab' },
+  { id: 'ece_lab', name: 'ECE Lab', fullName: 'Electronics Engineering Lab', code: 'IEC151', credits: 1, category: 'lab' },
+  { id: 'eng_lab', name: 'English Lab', fullName: 'English Language Lab', code: 'IAS155', credits: 1, category: 'lab' },
+  { id: 'ws_lab', name: 'Workshop', fullName: 'Workshop Practice Lab', code: 'IWS151', credits: 1, category: 'lab' },
 ];
 
-const COMMON_SEM_II_SUBJECTS: Subject[] = [
-  { id: 'eng_phy', name: 'Engineering Physics', fullName: 'Engineering Physics', code: 'KAS101T', credits: 4, category: 'theory' },
-  { id: 'eng_math2', name: 'Engineering Maths-II', fullName: 'Engineering Mathematics-II', code: 'KAS203T', credits: 4, category: 'theory' },
-  { id: 'basic_ee', name: 'Basic Electrical Engg', fullName: 'Basic Electrical Engineering', code: 'KEE101T', credits: 3, category: 'theory' },
-  { id: 'pps', name: 'Programming for PS', fullName: 'Programming for Problem Solving', code: 'KCS101T', credits: 3, category: 'theory' },
-  { id: 'env_eco', name: 'Environment & Ecology', fullName: 'Environment and Ecology', code: 'KAS105T', credits: 3, category: 'theory' },
-  { id: 'phy_lab', name: 'Engineering Physics Lab', fullName: 'Engineering Physics Lab', code: 'KAS151P', credits: 1, category: 'lab' },
-  { id: 'ee_lab', name: 'Basic Electrical Lab', fullName: 'Basic Electrical Engineering Lab', code: 'KEE151P', credits: 1, category: 'lab' },
-  { id: 'pps_lab', name: 'PPS Lab', fullName: 'Programming for Problem Solving Lab', code: 'KCS151P', credits: 1, category: 'lab' },
-  { id: 'egd_lab', name: 'Engg Graphics & Design', fullName: 'Engineering Graphics & Design Lab', code: 'KCE151P', credits: 2, category: 'lab' },
-  { id: 'yoga_audit', name: 'Sports and Yoga', fullName: 'Sports and Yoga / NSS (Audit Non-Credit)', code: 'KMC201', credits: 0, category: 'audit' },
+const PHYSICS_CYCLE_SEM_I: Subject[] = [
+  { id: 'maths1', name: 'Maths', fullName: 'Engineering Mathematics-I', code: 'IAS103', credits: 4, category: 'theory' },
+  { id: 'phy', name: 'Physics', fullName: 'Engineering Physics', code: 'IAS101', credits: 4, category: 'theory' },
+  { id: 'ee', name: 'EE', fullName: 'Fundamentals of Electrical Engineering', code: 'IEE101', credits: 3, category: 'theory' },
+  { id: 'pps', name: 'PPS', fullName: 'Programming for Problem Solving', code: 'ICS101', credits: 3, category: 'theory' },
+  { id: 'evs', name: 'EVS', fullName: 'Environment and Ecology', code: 'IAS104', credits: 2, category: 'theory' },
+  { id: 'iks', name: 'IKS', fullName: 'Indian Knowledge System', code: 'IVA101', credits: 2, category: 'theory' },
+  { id: 'phy_lab', name: 'Physics Lab', fullName: 'Engineering Physics Lab', code: 'IAS151', credits: 1, category: 'lab' },
+  { id: 'ee_lab', name: 'EE Lab', fullName: 'Basic Electrical Engineering Lab', code: 'IEE151', credits: 1, category: 'lab' },
+  { id: 'pps_lab', name: 'PPS Lab', fullName: 'Programming for Problem Solving Lab', code: 'ICS151', credits: 1, category: 'lab' },
+  { id: 'graphics_lab', name: 'Graphics Lab', fullName: 'Engineering Graphics & Design Lab', code: 'ICE151', credits: 1, category: 'lab' },
+];
+
+const CHEM_CYCLE_SEM_II: Subject[] = [
+  { id: 'maths2', name: 'Maths', fullName: 'Engineering Mathematics-II', code: 'IAS203', credits: 4, category: 'theory' },
+  { id: 'chem', name: 'Chemistry', fullName: 'Engineering Chemistry', code: 'IAS202', credits: 4, category: 'theory' },
+  { id: 'ece', name: 'ECE', fullName: 'Fundamentals of Electronics Engineering', code: 'IEC201', credits: 3, category: 'theory' },
+  { id: 'mech', name: 'Mechanical', fullName: 'Fundamentals of Mechanical Engineering', code: 'IME201', credits: 3, category: 'theory' },
+  { id: 'soft_skills', name: 'Soft Skills', fullName: 'Soft Skills & Professional Communication', code: 'IAS205', credits: 2, category: 'theory' },
+  { id: 'ai', name: 'AI', fullName: 'Artificial Intelligence', code: 'ICS202', credits: 2, category: 'theory' },
+  { id: 'chem_lab', name: 'Chem Lab', fullName: 'Engineering Chemistry Lab', code: 'IAS252', credits: 1, category: 'lab' },
+  { id: 'ece_lab', name: 'ECE Lab', fullName: 'Electronics Engineering Lab', code: 'IEC251', credits: 1, category: 'lab' },
+  { id: 'eng_lab', name: 'English Lab', fullName: 'English Language Lab', code: 'IAS255', credits: 1, category: 'lab' },
+  { id: 'ws_lab', name: 'Workshop', fullName: 'Workshop Practice Lab', code: 'IWS251', credits: 1, category: 'lab' },
+];
+
+const PHYSICS_CYCLE_SEM_II: Subject[] = [
+  { id: 'maths2', name: 'Maths', fullName: 'Engineering Mathematics-II', code: 'IAS203', credits: 4, category: 'theory' },
+  { id: 'phy', name: 'Physics', fullName: 'Engineering Physics', code: 'IAS201', credits: 4, category: 'theory' },
+  { id: 'ee', name: 'EE', fullName: 'Fundamentals of Electrical Engineering', code: 'IEE201', credits: 3, category: 'theory' },
+  { id: 'pps', name: 'PPS', fullName: 'Programming for Problem Solving', code: 'ICS201', credits: 3, category: 'theory' },
+  { id: 'evs', name: 'EVS', fullName: 'Environment and Ecology', code: 'IAS204', credits: 2, category: 'theory' },
+  { id: 'iks', name: 'IKS', fullName: 'Indian Knowledge System', code: 'IVA201', credits: 2, category: 'theory' },
+  { id: 'phy_lab', name: 'Physics Lab', fullName: 'Engineering Physics Lab', code: 'IAS251', credits: 1, category: 'lab' },
+  { id: 'ee_lab', name: 'EE Lab', fullName: 'Basic Electrical Engineering Lab', code: 'IEE251', credits: 1, category: 'lab' },
+  { id: 'pps_lab', name: 'PPS Lab', fullName: 'Programming for Problem Solving Lab', code: 'ICS251', credits: 1, category: 'lab' },
+  { id: 'graphics_lab', name: 'Graphics Lab', fullName: 'Engineering Graphics & Design Lab', code: 'ICE251', credits: 1, category: 'lab' },
 ];
 
 /* =========================================================================
@@ -482,8 +509,8 @@ const CHE_SEM_VIII_SUBJECTS: Subject[] = [
 
 export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
   'CSE-R': {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: CHEM_CYCLE_SEM_I,
+    II: PHYSICS_CYCLE_SEM_II,
     III: SEMESTER_III_CSE_SUBJECTS,
     IV: CSE_SEM_IV_SUBJECTS,
     V: CSE_SEM_V_SUBJECTS,
@@ -492,8 +519,18 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: CSE_SEM_VIII_SUBJECTS,
   },
   'CSE-AI': {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: PHYSICS_CYCLE_SEM_I,
+    II: CHEM_CYCLE_SEM_II,
+    III: SEMESTER_III_CSE_SUBJECTS,
+    IV: CSE_SEM_IV_SUBJECTS,
+    V: CSE_SEM_V_SUBJECTS,
+    VI: CSE_SEM_VI_SUBJECTS,
+    VII: CSE_SEM_VII_SUBJECTS,
+    VIII: CSE_SEM_VIII_SUBJECTS,
+  },
+  'CSE-SF': {
+    I: CHEM_CYCLE_SEM_I,
+    II: PHYSICS_CYCLE_SEM_II,
     III: SEMESTER_III_CSE_SUBJECTS,
     IV: CSE_SEM_IV_SUBJECTS,
     V: CSE_SEM_V_SUBJECTS,
@@ -502,8 +539,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: CSE_SEM_VIII_SUBJECTS,
   },
   IT: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: CHEM_CYCLE_SEM_I,
+    II: PHYSICS_CYCLE_SEM_II,
     III: SEMESTER_III_CSE_SUBJECTS,
     IV: CSE_SEM_IV_SUBJECTS,
     V: CSE_SEM_V_SUBJECTS,
@@ -512,8 +549,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: CSE_SEM_VIII_SUBJECTS,
   },
   ECE: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: PHYSICS_CYCLE_SEM_I,
+    II: CHEM_CYCLE_SEM_II,
     III: ECE_SEM_III_SUBJECTS,
     IV: ECE_SEM_IV_SUBJECTS,
     V: ECE_SEM_V_SUBJECTS,
@@ -522,8 +559,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: ECE_SEM_VIII_SUBJECTS,
   },
   EE: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: PHYSICS_CYCLE_SEM_I,
+    II: CHEM_CYCLE_SEM_II,
     III: EE_SEM_III_SUBJECTS,
     IV: EE_SEM_IV_SUBJECTS,
     V: EE_SEM_V_SUBJECTS,
@@ -532,8 +569,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: EE_SEM_VIII_SUBJECTS,
   },
   ME: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: PHYSICS_CYCLE_SEM_I,
+    II: CHEM_CYCLE_SEM_II,
     III: ME_SEM_III_SUBJECTS,
     IV: ME_SEM_IV_SUBJECTS,
     V: ME_SEM_V_SUBJECTS,
@@ -542,8 +579,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: ME_SEM_VIII_SUBJECTS,
   },
   CE: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: CHEM_CYCLE_SEM_I,
+    II: PHYSICS_CYCLE_SEM_II,
     III: CE_SEM_III_SUBJECTS,
     IV: CE_SEM_IV_SUBJECTS,
     V: CE_SEM_V_SUBJECTS,
@@ -552,8 +589,8 @@ export const CURRICULUM_DATABASE: Record<string, Record<string, Subject[]>> = {
     VIII: CE_SEM_VIII_SUBJECTS,
   },
   CHE: {
-    I: COMMON_SEM_I_SUBJECTS,
-    II: COMMON_SEM_II_SUBJECTS,
+    I: CHEM_CYCLE_SEM_I,
+    II: PHYSICS_CYCLE_SEM_II,
     III: CHE_SEM_III_SUBJECTS,
     IV: CHE_SEM_IV_SUBJECTS,
     V: CHE_SEM_V_SUBJECTS,
